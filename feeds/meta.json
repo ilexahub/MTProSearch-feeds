@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:59:11Z",
+  "generated_at": "2026-12-29T18:50:18Z",
   "ports": [
     443,
     853,
@@ -10,24 +10,24 @@
   "fetch": {
     "ok": 24,
     "fail": 13,
-    "kept": 415
+    "kept": 433
   },
   "ru": {
-    "kept": 299
+    "kept": 304
   },
   "en": {
-    "kept": 555
+    "kept": 590
   },
   "archive": {
-    "known": 5587,
-    "queued": 3649,
-    "queued_daily": 3533,
-    "queued_far": 116,
-    "held": 1523,
-    "dropped": 14,
-    "probed": 680,
-    "alive": 439,
-    "deferred": 2969,
+    "known": 5579,
+    "queued": 3604,
+    "queued_daily": 3499,
+    "queued_far": 105,
+    "held": 1542,
+    "dropped": 9,
+    "probed": 692,
+    "alive": 461,
+    "deferred": 2912,
     "skipped_live": 0
   }
 }
