@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:31:27Z",
+  "generated_at": "2026-12-29T02:24:50Z",
   "ports": [
     443,
     853,
@@ -8,26 +8,26 @@
   "dedupe": "host|port",
   "split": "ru_whitelist_sni",
   "fetch": {
-    "ok": 20,
-    "fail": 17,
-    "kept": 398
+    "ok": 24,
+    "fail": 13,
+    "kept": 402
   },
   "ru": {
-    "kept": 292
+    "kept": 296
   },
   "en": {
-    "kept": 537
+    "kept": 533
   },
   "archive": {
     "known": 5593,
-    "queued": 3664,
-    "queued_daily": 3555,
-    "queued_far": 109,
-    "held": 1531,
-    "dropped": 7,
-    "probed": 657,
-    "alive": 431,
-    "deferred": 3007,
+    "queued": 3658,
+    "queued_daily": 3538,
+    "queued_far": 120,
+    "held": 1533,
+    "dropped": 16,
+    "probed": 699,
+    "alive": 427,
+    "deferred": 2959,
     "skipped_live": 0
   }
 }
